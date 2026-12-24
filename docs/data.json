@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-23T02:28:01+00:00",
+ "generated_at": "2026-12-24T02:41:59+00:00",
  "entity": "Duquesne Family Office LLC",
  "cik": 1536411,
  "latest": {
@@ -14,7 +14,7 @@
    }
   ],
   "total_value": 4470867000,
-  "est_total_value": 4185399978.3847523,
+  "est_total_value": 4148388835.649183,
   "count": 65,
   "positions": [
    {
@@ -31,10 +31,10 @@
     "change": "reduce",
     "share_change_pct": -0.8046935856129324,
     "prev_shares": 3186306,
-    "price_change_pct": -21.352011933243652,
-    "price_as_of": "2026-12-21",
-    "est_value": 1027406194.9118615,
-    "est_weight": 0.2454738376780808
+    "price_change_pct": -23.69165601813792,
+    "price_as_of": "2026-12-22",
+    "est_value": 996842605.355458,
+    "est_weight": 0.24029632824895542
    },
    {
     "key": "G7997R103",
@@ -50,10 +50,10 @@
     "change": "add",
     "share_change_pct": 180.15573770491804,
     "prev_shares": 122000,
-    "price_change_pct": -33.68172530024744,
-    "price_as_of": "2026-12-21",
-    "est_value": 209066371.44272894,
-    "est_weight": 0.04995134814412952
+    "price_change_pct": -34.2007132464774,
+    "price_as_of": "2026-12-23",
+    "est_value": 207430277.5118774,
+    "est_weight": 0.05000261203321278
    },
    {
     "key": "023135106",
@@ -69,10 +69,10 @@
     "change": "add",
     "share_change_pct": 42.651403249630725,
     "prev_shares": 541600,
-    "price_change_pct": 8.21593486741481,
-    "price_as_of": "2026-12-21",
-    "est_value": 208308099.50433278,
-    "est_weight": 0.04977017742154334
+    "price_change_pct": 9.668872939206018,
+    "price_as_of": "2026-12-23",
+    "est_value": 211104903.58686584,
+    "est_weight": 0.05088840799414358
    },
    {
     "key": "35137L105",
@@ -88,10 +88,10 @@
     "change": "add",
     "share_change_pct": 38.16792161843418,
     "prev_shares": 2204600,
-    "price_change_pct": 14.541101976810777,
-    "price_as_of": "2026-12-21",
-    "est_value": 218584511.95744684,
-    "est_weight": 0.05222547739435023
+    "price_change_pct": 16.695927900579434,
+    "price_as_of": "2026-12-22",
+    "est_value": 222696674.00907075,
+    "est_weight": 0.053682690517177827
    },
    {
     "key": "984245100",
@@ -107,10 +107,10 @@
     "change": "add",
     "share_change_pct": 12.838904876458196,
     "prev_shares": 3138897,
-    "price_change_pct": -25.693199269264433,
-    "price_as_of": "2026-12-21",
-    "est_value": 131935440.03745754,
-    "est_weight": 0.031522779356532284
+    "price_change_pct": -25.014962394451867,
+    "price_as_of": "2026-12-23",
+    "est_value": 133139683.52053098,
+    "est_weight": 0.03209431150146655
    },
    {
     "key": "91332U101",
@@ -126,10 +126,10 @@
     "change": "add",
     "share_change_pct": 435.52589725021494,
     "prev_shares": 738785,
-    "price_change_pct": 32.25018486322917,
-    "price_as_of": "2026-12-21",
-    "est_value": 214159336.85827017,
-    "est_weight": 0.0511681889339808
+    "price_change_pct": 25.824577610588474,
+    "price_as_of": "2026-12-22",
+    "est_value": 203754029.75370646,
+    "est_weight": 0.04911642515348273
    },
    {
     "key": "81141R100",
@@ -145,10 +145,10 @@
     "change": "add",
     "share_change_pct": 44.80932444165632,
     "prev_shares": 1099905,
-    "price_change_pct": -22.20624754626731,
-    "price_as_of": "2026-12-21",
-    "est_value": 120636327.80505235,
-    "est_weight": 0.02882313003012172
+    "price_change_pct": -21.80567299079943,
+    "price_as_of": "2026-12-22",
+    "est_value": 121257506.7797075,
+    "est_weight": 0.02923002437420548
    },
    {
     "key": "464286400",
@@ -164,10 +164,10 @@
     "change": "reduce",
     "share_change_pct": -1.7053871025007494,
     "prev_shares": 3436170,
-    "price_change_pct": -16.39837983196266,
-    "price_as_of": "2026-12-21",
-    "est_value": 105182542.3982145,
-    "est_weight": 0.025130822129646735
+    "price_change_pct": -16.12090906723801,
+    "price_as_of": "2026-12-23",
+    "est_value": 105531639.46614517,
+    "est_weight": 0.025439187030699473
    },
    {
     "key": "457669307",
@@ -183,10 +183,10 @@
     "change": "reduce",
     "share_change_pct": -23.30612273547228,
     "prev_shares": 1424690,
-    "price_change_pct": 49.045028935418046,
-    "price_as_of": "2026-12-21",
-    "est_value": 185881507.83680663,
-    "est_weight": 0.044411886270554916
+    "price_change_pct": 48.80848695616835,
+    "price_as_of": "2026-12-23",
+    "est_value": 185586504.50738537,
+    "est_weight": 0.044737007995139605
    },
    {
     "key": "023135106-CALL",
@@ -202,10 +202,10 @@
     "change": "same",
     "share_change_pct": 0.0,
     "prev_shares": 459300,
-    "price_change_pct": 8.21593486741481,
-    "price_as_of": "2026-12-21",
-    "est_value": 123836905.06552614,
-    "est_weight": 0.029587830483364656
+    "price_change_pct": 9.668872939206018,
+    "price_as_of": "2026-12-23",
+    "est_value": 125499574.7479804,
+    "est_weight": 0.03025260642625872
    },
    {
     "key": "G7997R103-CALL",
@@ -221,10 +221,10 @@
     "change": "new",
     "share_change_pct": null,
     "prev_shares": null,
-    "price_change_pct": -33.68172530024744,
-    "price_as_of": "2026-12-21",
-    "est_value": 59944425.31835934,
-    "est_weight": 0.014322269228255061
+    "price_change_pct": -34.2007132464774,
+    "price_as_of": "2026-12-23",
+    "est_value": 59475317.30364154,
+    "est_weight": 0.014336967834967724
    },
    {
     "key": "76155X100",
@@ -240,10 +240,10 @@
     "change": "add",
     "share_change_pct": 9.184482978675483,
     "prev_shares": 399587,
-    "price_change_pct": -15.180741126972297,
-    "price_as_of": "2026-12-21",
-    "est_value": 75957342.70597377,
-    "est_weight": 0.018148168179445437
+    "price_change_pct": -14.542527352417157,
+    "price_as_of": "2026-12-22",
+    "est_value": 76528875.9053634,
+    "est_weight": 0.01844785504379735
    },
    {
     "key": "G0896C103",
@@ -259,10 +259,10 @@
     "change": "reduce",
     "share_change_pct": -43.22675449464165,
     "prev_shares": 2901733,
-    "price_change_pct": 22.131462121881906,
-    "price_as_of": "2026-12-21",
-    "est_value": 105912403.95209599,
-    "est_weight": 0.02530520487864344
+    "price_change_pct": 23.32826542872588,
+    "price_as_of": "2026-12-22",
+    "est_value": 106950271.77979109,
+    "est_weight": 0.02578115890697464
    },
    {
     "key": "861012102",
@@ -278,10 +278,10 @@
     "change": "reduce",
     "share_change_pct": -47.93933378022998,
     "prev_shares": 3102880,
-    "price_change_pct": -11.511631148016122,
-    "price_as_of": "2026-12-21",
-    "est_value": 76274319.29934454,
-    "est_weight": 0.01822390206270815
+    "price_change_pct": -14.94898786481037,
+    "price_as_of": "2026-12-23",
+    "est_value": 73311420.9301694,
+    "est_weight": 0.017672263578613377
    },
    {
     "key": "N62509109",
@@ -297,10 +297,10 @@
     "change": "add",
     "share_change_pct": 9.348089634825184,
     "prev_shares": 3070146,
-    "price_change_pct": -1.4391463234442958,
-    "price_as_of": "2026-12-21",
-    "est_value": 80470994.59276067,
-    "est_weight": 0.019226596026269485
+    "price_change_pct": -3.083881617644979,
+    "price_as_of": "2026-12-22",
+    "est_value": 79128134.01445758,
+    "est_weight": 0.019074425553957212
    },
    {
     "key": "12514G108",
@@ -316,10 +316,10 @@
     "change": "reduce",
     "share_change_pct": -22.609046306875463,
     "prev_shares": 743950,
-    "price_change_pct": 44.112865358468326,
-    "price_as_of": "2026-12-21",
-    "est_value": 106338001.0907066,
-    "est_weight": 0.0254068910115838
+    "price_change_pct": 43.52522520556854,
+    "price_as_of": "2026-12-22",
+    "est_value": 105904393.17468491,
+    "est_weight": 0.025529042086073376
    },
    {
     "key": "457669307-CALL",
@@ -335,10 +335,10 @@
     "change": "reduce",
     "share_change_pct": -59.25925925925925,
     "prev_shares": 1350000,
-    "price_change_pct": 49.045028935418046,
-    "price_as_of": "2026-12-21",
-    "est_value": 93565997.81478739,
-    "est_weight": 0.0223553300277162
+    "price_change_pct": 48.80848695616835,
+    "price_as_of": "2026-12-23",
+    "est_value": 93417503.8564738,
+    "est_weight": 0.02251898449192863
    },
    {
     "key": "88023U101",
@@ -354,10 +354,10 @@
     "change": "new",
     "share_change_pct": null,
     "prev_shares": null,
-    "price_change_pct": -4.840163724129509,
-    "price_as_of": "2026-12-21",
-    "est_value": 58725038.162565194,
-    "est_weight": 0.014030926187663578
+    "price_change_pct": -4.969350235337878,
+    "price_as_of": "2026-12-23",
+    "est_value": 58645314.58276829,
+    "est_weight": 0.014136889502449658
    },
    {
     "key": "651639106",
@@ -373,10 +373,10 @@
     "change": "new",
     "share_change_pct": null,
     "prev_shares": null,
-    "price_change_pct": -7.257685422659776,
-    "price_as_of": "2026-12-21",
-    "est_value": 40690690.520808026,
-    "est_weight": 0.009722055414286009
+    "price_change_pct": -6.292796272499713,
+    "price_as_of": "2026-12-23",
+    "est_value": 41114035.63544075,
+    "est_weight": 0.009910844249248589
    },
    {
     "key": "06849F108",
@@ -392,10 +392,10 @@
     "change": "new",
     "share_change_pct": null,
     "prev_shares": null,
-    "price_change_pct": -13.502627391123845,
-    "price_as_of": "2026-12-21",
-    "est_value": 37099588.08567307,
-    "est_weight": 0.008864048424827178
+    "price_change_pct": -12.46495044689918,
+    "price_as_of": "2026-12-23",
+    "est_value": 37544658.10382047,
+    "est_weight": 0.009050419232927353
    },
    {
     "key": "008474108",
@@ -411,10 +411,10 @@
     "change": "new",
     "share_change_pct": null,
     "prev_shares": null,
-    "price_change_pct": -8.017484959697319,
-    "price_as_of": "2026-12-21",
-    "est_value": 38949995.99381617,
-    "est_weight": 0.009306158597737634
+    "price_change_pct": -6.852185507264763,
+    "price_as_of": "2026-12-23",
+    "est_value": 39443442.04694874,
+    "est_weight": 0.00950813523264538
    },
    {
     "key": "G11448100",
@@ -430,10 +430,10 @@
     "change": "reduce",
     "share_change_pct": -7.202466360064913,
     "prev_shares": 4074993,
-    "price_change_pct": -70.25738843055751,
-    "price_as_of": "2026-12-21",
-    "est_value": 11798299.157366447,
-    "est_weight": 0.002818917957255712
+    "price_change_pct": -72.25929314276331,
+    "price_as_of": "2026-12-22",
+    "est_value": 11004183.596128648,
+    "est_weight": 0.0026526403459492965
    },
    {
     "key": "22266T109",
@@ -449,10 +449,10 @@
     "change": "same",
     "share_change_pct": 0.0,
     "prev_shares": 2667485,
-    "price_change_pct": 33.0930009861969,
-    "price_as_of": "2026-12-21",
-    "est_value": 49241748.50487313,
-    "est_weight": 0.011765123706020737
+    "price_change_pct": 32.44413115215341,
+    "price_as_of": "2026-12-22",
+    "est_value": 49001679.64367372,
+    "est_weight": 0.011812219535106677
    },
    {
     "key": "958102105",
@@ -468,10 +468,10 @@
     "change": "new",
     "share_change_pct": null,
     "prev_shares": null,
-    "price_change_pct": -19.32302698973646,
-    "price_as_of": "2026-12-21",
-    "est_value": 29683478.679666266,
-    "est_weight": 0.0070921486197173065
+    "price_change_pct": -20.166236636599834,
+    "price_as_of": "2026-12-23",
+    "est_value": 29373236.554295823,
+    "est_weight": 0.007080637258946628
    },
    {
     "key": "44916Y106",
@@ -487,10 +487,10 @@
     "change": "same",
     "share_change_pct": 0.0,
     "prev_shares": 2941500,
-    "price_change_pct": -34.71882697597114,
-    "price_as_of": "2026-12-21",
-    "est_value": 23561280.967832495,
-    "est_weight": 0.005629397689471334
+    "price_change_pct": -32.51834210216238,
+    "price_as_of": "2026-12-22",
+    "est_value": 24355479.968487553,
+    "est_weight": 0.005871069693175509
    },
    {
     "key": "35137L204",
@@ -506,10 +506,10 @@
     "change": "same",
     "share_change_pct": 0.0,
     "prev_shares": 632600,
-    "price_change_pct": 13.907634320540406,
-    "price_as_of": "2026-12-21",
-    "est_value": 40568203.963260464,
-    "est_weight": 0.009692790216651342
+    "price_change_pct": 16.11013078584729,
+    "price_as_of": "2026-12-22",
+    "est_value": 41352623.079379514,
+    "est_weight": 0.00996835752811205
    },
    {
     "key": "343412102",
@@ -525,10 +525,10 @@
     "change": "reduce",
     "share_change_pct": -26.38973732437385,
     "prev_shares": 982200,
-    "price_change_pct": 8.667497114876333,
-    "price_as_of": "2026-12-21",
-    "est_value": 37617427.47625674,
-    "est_weight": 0.008987773610773091
+    "price_change_pct": 8.145358446490869,
+    "price_as_of": "2026-12-23",
+    "est_value": 37436678.73342174,
+    "est_weight": 0.009024390002140016
    },
    {
     "key": "12514G108-CALL",
@@ -544,10 +544,10 @@
     "change": "same",
     "share_change_pct": 0.0,
     "prev_shares": 250000,
-    "price_change_pct": 44.112865358468326,
-    "price_as_of": "2026-12-21",
-    "est_value": 46173762.06085325,
-    "est_weight": 0.011032102618462962
+    "price_change_pct": 43.52522520556854,
+    "price_as_of": "2026-12-22",
+    "est_value": 45985482.15586416,
+    "est_weight": 0.011085142684959491
    },
    {
     "key": "830830105",
@@ -563,10 +563,10 @@
     "change": "add",
     "share_change_pct": 45.911949685534594,
     "prev_shares": 254400,
-    "price_change_pct": 7.67794873438401,
-    "price_as_of": "2026-12-21",
-    "est_value": 34254509.05138224,
-    "est_weight": 0.008184285666432744
+    "price_change_pct": 7.9229885149565416,
+    "price_as_of": "2026-12-23",
+    "est_value": 34332461.106377974,
+    "est_weight": 0.008276095242408799
    },
    {
     "key": "03831W108",
@@ -582,10 +582,10 @@
     "change": "new",
     "share_change_pct": null,
     "prev_shares": null,
-    "price_change_pct": 70.83635167666475,
-    "price_as_of": "2026-12-21",
-    "est_value": 54308876.198011726,
-    "est_weight": 0.012975791197612335
+    "price_change_pct": 71.33216907766362,
+    "price_as_of": "2026-12-22",
+    "est_value": 54466496.549789265,
+    "est_weight": 0.013129554317987596
    },
    {
     "key": "149568107",
@@ -601,10 +601,10 @@
     "change": "add",
     "share_change_pct": 43.34177215189873,
     "prev_shares": 39500,
-    "price_change_pct": 16.031843386750634,
-    "price_as_of": "2026-12-21",
-    "est_value": 36807621.35914504,
-    "est_weight": 0.008794290043779757
+    "price_change_pct": 16.465569269987903,
+    "price_as_of": "2026-12-23",
+    "est_value": 36945207.88382556,
+    "est_weight": 0.0089059172964542
    },
    {
     "key": "234264109",
@@ -620,10 +620,10 @@
     "change": "add",
     "share_change_pct": 59.73828007789093,
     "prev_shares": 1123109,
-    "price_change_pct": -18.5738910615432,
-    "price_as_of": "2026-12-21",
-    "est_value": 25403317.466619752,
-    "est_weight": 0.006069507716780634
+    "price_change_pct": -17.366300230505118,
+    "price_as_of": "2026-12-23",
+    "est_value": 25780061.654087014,
+    "est_weight": 0.006214475709833667
    },
    {
     "key": "84615Q103",
@@ -639,10 +639,10 @@
     "change": "new",
     "share_change_pct": null,
     "prev_shares": null,
-    "price_change_pct": 0.6032106976187723,
-    "price_as_of": "2026-12-21",
-    "est_value": 30676937.03802489,
-    "est_weight": 0.007329511443698117
+    "price_change_pct": -0.3380581365322821,
+    "price_as_of": "2026-12-22",
+    "est_value": 30389915.932427213,
+    "est_weight": 0.007325715388893019
    },
    {
     "key": "77543R102",
@@ -661,7 +661,7 @@
     "price_change_pct": null,
     "price_as_of": null,
     "est_value": 28028000,
-    "est_weight": 0.006696612066887019
+    "est_weight": 0.006756357976653818
    },
    {
     "key": "87305R109",
@@ -677,10 +677,10 @@
     "change": "new",
     "share_change_pct": null,
     "prev_shares": null,
-    "price_change_pct": -39.13220541182708,
-    "price_as_of": "2026-12-21",
-    "est_value": 16562126.90744185,
-    "est_weight": 0.00395711927007597
+    "price_change_pct": -43.438614923255145,
+    "price_as_of": "2026-12-23",
+    "est_value": 15390352.879382275,
+    "est_weight": 0.0037099590923409267
    },
    {
     "key": "76243J105",
@@ -696,10 +696,10 @@
     "change": "add",
     "share_change_pct": 32.55213193332613,
     "prev_shares": 203618,
-    "price_change_pct": 34.359087565564806,
-    "price_as_of": "2026-12-21",
-    "est_value": 34528941.9134745,
-    "est_weight": 0.008249854755052601
+    "price_change_pct": 34.30657162408393,
+    "price_as_of": "2026-12-22",
+    "est_value": 34515445.84167333,
+    "est_weight": 0.008320205074573728
    },
    {
     "key": "444859102",
@@ -715,10 +715,10 @@
     "change": "new",
     "share_change_pct": null,
     "prev_shares": null,
-    "price_change_pct": 15.534329113282851,
-    "price_as_of": "2026-12-21",
-    "est_value": 28751873.14313157,
-    "est_weight": 0.006869564030109164
+    "price_change_pct": 14.181777262189165,
+    "price_as_of": "2026-12-23",
+    "est_value": 28415277.089468397,
+    "est_weight": 0.006849714001079574
    },
    {
     "key": "88160R101-CALL",
@@ -734,10 +734,10 @@
     "change": "reduce",
     "share_change_pct": -50.0,
     "prev_shares": 126000,
-    "price_change_pct": 10.352022558288398,
-    "price_as_of": "2026-12-21",
-    "est_value": 24666987.602454204,
-    "est_weight": 0.005893579521633628
+    "price_change_pct": 11.050982701974998,
+    "price_as_of": "2026-12-23",
+    "est_value": 24823226.163372472,
+    "est_weight": 0.005983823394290828
    },
    {
     "key": "000899104",
@@ -753,10 +753,10 @@
     "change": "reduce",
     "share_change_pct": -20.52002255658002,
     "prev_shares": 2784110,
-    "price_change_pct": 28.713860330161477,
-    "price_as_of": "2026-12-21",
-    "est_value": 28566754.161676038,
-    "est_weight": 0.006825334331057325
+    "price_change_pct": 29.012960367747475,
+    "price_as_of": "2026-12-22",
+    "est_value": 28633136.424017876,
+    "est_weight": 0.006902230614921869
    },
    {
     "key": "767292105",
@@ -772,10 +772,10 @@
     "change": "add",
     "share_change_pct": 19.97880233174351,
     "prev_shares": 754800,
-    "price_change_pct": -12.903227943879081,
-    "price_as_of": "2026-12-21",
-    "est_value": 15893418.964800945,
-    "est_weight": 0.003797347696010311
+    "price_change_pct": -14.441686861055947,
+    "price_as_of": "2026-12-22",
+    "est_value": 15612680.98159451,
+    "est_weight": 0.0037635529358836673
    },
    {
     "key": "07782B104",
@@ -791,10 +791,10 @@
     "change": "same",
     "share_change_pct": 0.0,
     "prev_shares": 106100,
-    "price_change_pct": -23.654464547891674,
-    "price_as_of": "2026-12-21",
-    "est_value": 13755938.577760879,
-    "est_weight": 0.0032866485040384673
+    "price_change_pct": -25.203161485818903,
+    "price_as_of": "2026-12-22",
+    "est_value": 13476894.36348515,
+    "est_weight": 0.003248705677652839
    },
    {
     "key": "07373V105",
@@ -810,10 +810,10 @@
     "change": "add",
     "share_change_pct": 355.53385416666663,
     "prev_shares": 153600,
-    "price_change_pct": 9.979544174114952,
-    "price_as_of": "2026-12-21",
-    "est_value": 18815300.417307585,
-    "est_weight": 0.004495460532918736
+    "price_change_pct": 7.075662528643378,
+    "price_as_of": "2026-12-22",
+    "est_value": 18318504.345400307,
+    "est_weight": 0.0044158117937210285
    },
    {
     "key": "N4732M103",
@@ -829,10 +829,10 @@
     "change": "add",
     "share_change_pct": 114.39243787162677,
     "prev_shares": 655900,
-    "price_change_pct": 17.80336789790329,
-    "price_as_of": "2026-12-21",
-    "est_value": 18702462.687471125,
-    "est_weight": 0.004468500689076044
+    "price_change_pct": 20.37201238712285,
+    "price_as_of": "2026-12-22",
+    "est_value": 19110260.686579622,
+    "est_weight": 0.004606670551794851
    },
    {
     "key": "46137V357",
@@ -848,10 +848,10 @@
     "change": "same",
     "share_change_pct": 0.0,
     "prev_shares": 74400,
-    "price_change_pct": 3.6434412402981176,
-    "price_as_of": "2026-12-21",
-    "est_value": 16040895.40076094,
-    "est_weight": 0.0038325836201087552
+    "price_change_pct": 4.256261284537266,
+    "price_as_of": "2026-12-23",
+    "est_value": 16135741.559007833,
+    "est_weight": 0.003889640580541854
    },
    {
     "key": "75943R102",
@@ -867,10 +867,10 @@
     "change": "add",
     "share_change_pct": 144.297994269341,
     "prev_shares": 349000,
-    "price_change_pct": 40.554027210944746,
-    "price_as_of": "2026-12-21",
-    "est_value": 21629859.247492287,
-    "est_weight": 0.005167931227409185
+    "price_change_pct": 41.32964713097769,
+    "price_as_of": "2026-12-22",
+    "est_value": 21749219.396986157,
+    "est_weight": 0.005242811187341993
    },
    {
     "key": "69608A108",
@@ -886,10 +886,10 @@
     "change": "new",
     "share_change_pct": null,
     "prev_shares": null,
-    "price_change_pct": 10.686976695126615,
-    "price_as_of": "2026-12-21",
-    "est_value": 16584229.718230821,
-    "est_weight": 0.003962400201624476
+    "price_change_pct": 9.99732512330822,
+    "price_as_of": "2026-12-22",
+    "est_value": 16480899.223225271,
+    "est_weight": 0.003972843404069708
    },
    {
     "key": "874039100",
@@ -905,10 +905,10 @@
     "change": "reduce",
     "share_change_pct": -94.45461945461946,
     "prev_shares": 589680,
-    "price_change_pct": -21.270738623057028,
-    "price_as_of": "2026-12-21",
-    "est_value": 11744043.919598583,
-    "est_weight": 0.0028059549816624443
+    "price_change_pct": -23.071634689135557,
+    "price_as_of": "2026-12-23",
+    "est_value": 11475404.25342165,
+    "est_weight": 0.002766231592084077
    },
    {
     "key": "759916109",
@@ -924,10 +924,10 @@
     "change": "same",
     "share_change_pct": 0.0,
     "prev_shares": 77400,
-    "price_change_pct": -5.867970155544711,
-    "price_as_of": "2026-12-21",
-    "est_value": 14005904.720556503,
-    "est_weight": 0.003346371862400048
+    "price_change_pct": -5.326947126861958,
+    "price_as_of": "2026-12-23",
+    "est_value": 14086403.53699421,
+    "est_weight": 0.003395632399726537
    },
    {
     "key": "87162W100",
@@ -943,10 +943,10 @@
     "change": "new",
     "share_change_pct": null,
     "prev_shares": null,
-    "price_change_pct": -5.2802427723549705,
-    "price_as_of": "2026-12-21",
-    "est_value": 13745731.168875847,
-    "est_weight": 0.003284209690797738
+    "price_change_pct": -5.369956313975132,
+    "price_as_of": "2026-12-23",
+    "est_value": 13732711.93971593,
+    "est_weight": 0.0033103724081271885
    },
    {
     "key": "G25508105",
@@ -962,10 +962,10 @@
     "change": "reduce",
     "share_change_pct": -71.21243598197108,
     "prev_shares": 553555,
-    "price_change_pct": 5.6561268932805,
-    "price_as_of": "2026-12-21",
-    "est_value": 13941325.943568362,
-    "est_weight": 0.003330942327033857
+    "price_change_pct": 6.359523805998979,
+    "price_as_of": "2026-12-23",
+    "est_value": 14034139.166201565,
+    "est_weight": 0.0033830336842099224
    },
    {
     "key": "67080N101",
@@ -981,10 +981,10 @@
     "change": "reduce",
     "share_change_pct": -50.0,
     "prev_shares": 4539800,
-    "price_change_pct": -0.5357095264657774,
-    "price_as_of": "2026-12-21",
-    "est_value": 12642905.962090936,
-    "est_weight": 0.0030207163060602255
+    "price_change_pct": -2.321430654550116,
+    "price_as_of": "2026-12-22",
+    "est_value": 12415922.949500134,
+    "est_weight": 0.002992950622854803
    },
    {
     "key": "697435105",
@@ -1000,10 +1000,10 @@
     "change": "reduce",
     "share_change_pct": -74.28204029147021,
     "prev_shares": 116650,
-    "price_change_pct": 24.149911353006146,
-    "price_as_of": "2026-12-21",
-    "est_value": 14797427.934164803,
-    "est_weight": 0.003535487172214181
+    "price_change_pct": 24.05426692292696,
+    "price_as_of": "2026-12-22",
+    "est_value": 14786028.074543664,
+    "est_weight": 0.0035642821009158835
    },
    {
     "key": "74623V103",
@@ -1019,10 +1019,10 @@
     "change": "same",
     "share_change_pct": 0.0,
     "prev_shares": 2681415,
-    "price_change_pct": -56.68934166194515,
-    "price_as_of": "2026-12-21",
-    "est_value": 5121485.348474986,
-    "est_weight": 0.0012236549373834259
+    "price_change_pct": -57.596370306776066,
+    "price_as_of": "2026-12-22",
+    "est_value": 5014229.21122373,
+    "est_weight": 0.0012087172658777662
    },
    {
     "key": "45765U103",
@@ -1038,10 +1038,10 @@
     "change": "new",
     "share_change_pct": null,
     "prev_shares": null,
-    "price_change_pct": 10.171438812375854,
-    "price_as_of": "2026-12-21",
-    "est_value": 11555882.217030104,
-    "est_weight": 0.002760998298062256
+    "price_change_pct": 10.260998294904589,
+    "price_as_of": "2026-12-23",
+    "est_value": 11565276.111152543,
+    "est_weight": 0.002787895872191713
    },
    {
     "key": "83056P715",
@@ -1057,10 +1057,10 @@
     "change": "same",
     "share_change_pct": 0.0,
     "prev_shares": 300200,
-    "price_change_pct": -4.002686327049543,
-    "price_as_of": "2026-12-21",
-    "est_value": 8567760.245310828,
-    "est_weight": 0.0020470588927124084
+    "price_change_pct": -5.247223309661164,
+    "price_as_of": "2026-12-22",
+    "est_value": 8456685.319612741,
+    "est_weight": 0.0020385469286148417
    },
    {
     "key": "23255M303",
@@ -1076,10 +1076,10 @@
     "change": "new",
     "share_change_pct": null,
     "prev_shares": null,
-    "price_change_pct": 24.906253814697266,
-    "price_as_of": "2026-12-21",
-    "est_value": 11134143.465042114,
-    "est_weight": 0.002660234033197241
+    "price_change_pct": 25.75000524520874,
+    "price_as_of": "2026-12-22",
+    "est_value": 11209355.467557907,
+    "est_weight": 0.0027020985523898582
    },
    {
     "key": "68062P106",
@@ -1095,10 +1095,10 @@
     "change": "same",
     "share_change_pct": 0.0,
     "prev_shares": 986827,
-    "price_change_pct": -13.888891648363078,
-    "price_as_of": "2026-12-21",
-    "est_value": 7341833.098060564,
-    "est_weight": 0.0017541532794898987
+    "price_change_pct": -11.68981699939855,
+    "price_as_of": "2026-12-22",
+    "est_value": 7529326.20263128,
+    "est_weight": 0.0018150001123154148
    },
    {
     "key": "55306N104",
@@ -1114,10 +1114,10 @@
     "change": "new",
     "share_change_pct": null,
     "prev_shares": null,
-    "price_change_pct": -21.819000883698834,
-    "price_as_of": "2026-12-21",
-    "est_value": 6621930.6251507085,
-    "est_weight": 0.001582150011790814
+    "price_change_pct": -26.558385730739708,
+    "price_as_of": "2026-12-23",
+    "est_value": 6220504.728606347,
+    "est_weight": 0.0014994989561128973
    },
    {
     "key": "77311W101",
@@ -1133,10 +1133,10 @@
     "change": "same",
     "share_change_pct": 0.0,
     "prev_shares": 652220,
-    "price_change_pct": 37.185053413217716,
-    "price_as_of": "2026-12-21",
-    "est_value": 10298481.959730254,
-    "est_weight": 0.002460572947129581
+    "price_change_pct": 36.229365711307636,
+    "price_as_of": "2026-12-22",
+    "est_value": 10226738.483947864,
+    "est_weight": 0.0024652314161257927
    },
    {
     "key": "19240Q201",
@@ -1152,10 +1152,10 @@
     "change": "new",
     "share_change_pct": null,
     "prev_shares": null,
-    "price_change_pct": -15.677702642088832,
-    "price_as_of": "2026-12-21",
-    "est_value": 5970018.65294011,
-    "est_weight": 0.001426391428243875
+    "price_change_pct": -17.645220292807196,
+    "price_as_of": "2026-12-22",
+    "est_value": 5830718.403269251,
+    "est_weight": 0.0014055380617079497
    },
    {
     "key": "61559X104",
@@ -1171,10 +1171,10 @@
     "change": "new",
     "share_change_pct": null,
     "prev_shares": null,
-    "price_change_pct": 23.418801844324655,
-    "price_as_of": "2026-12-21",
-    "est_value": 7133606.746601965,
-    "est_weight": 0.0017044026337848354
+    "price_change_pct": 23.247865909150377,
+    "price_as_of": "2026-12-22",
+    "est_value": 7123726.649548892,
+    "est_weight": 0.0017172273216847806
    },
    {
     "key": "532457108",
@@ -1190,10 +1190,10 @@
     "change": "reduce",
     "share_change_pct": -69.30533117932148,
     "prev_shares": 12380,
-    "price_change_pct": 13.740207091560318,
-    "price_as_of": "2026-12-21",
-    "est_value": 5001156.905815907,
-    "est_weight": 0.0011949053690553072
+    "price_change_pct": 15.017380861089368,
+    "price_as_of": "2026-12-23",
+    "est_value": 5057314.2364620995,
+    "est_weight": 0.0012191032318383623
    },
    {
     "key": "051774107",
@@ -1209,10 +1209,10 @@
     "change": "same",
     "share_change_pct": 0.0,
     "prev_shares": 633700,
-    "price_change_pct": -34.47653177913109,
-    "price_as_of": "2026-12-21",
-    "est_value": 2300528.9692347073,
-    "est_weight": 0.0005496557034251569
+    "price_change_pct": -35.19855705976354,
+    "price_as_of": "2026-12-22",
+    "est_value": 2275178.6616317024,
+    "est_weight": 0.0005484487476390721
    },
    {
     "key": "23306J309",
@@ -1228,10 +1228,10 @@
     "change": "reduce",
     "share_change_pct": -54.86575386774415,
     "prev_shares": 383363,
-    "price_change_pct": -27.721089842119873,
-    "price_as_of": "2026-12-21",
-    "est_value": 1470875.8217128606,
-    "est_weight": 0.00035143016899438783
+    "price_change_pct": -27.040818395274314,
+    "price_as_of": "2026-12-22",
+    "est_value": 1484719.3456561677,
+    "est_weight": 0.0003579026471427246
    },
    {
     "key": "94352A104",
@@ -1247,10 +1247,10 @@
     "change": "new",
     "share_change_pct": null,
     "prev_shares": null,
-    "price_change_pct": -28.648646732940584,
-    "price_as_of": "2026-12-21",
-    "est_value": 456648.66090918024,
-    "est_weight": 0.00010910514246368685
+    "price_change_pct": -30.54054323994736,
+    "price_as_of": "2026-12-22",
+    "est_value": 444540.5232643369,
+    "est_weight": 0.00010715980128096421
    }
   ],
   "exits": [
